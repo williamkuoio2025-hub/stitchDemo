@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Copyright (c) Huawei Technologies Co., Ltd.
+# SPDX-License-Identifier: Apache-2.0
+set -e
+
+DIR_S=$(cd "$(dirname "$0")" && pwd)
+"$DIR_S"/hvigor/wrapper/bin/hvigor "$@"
